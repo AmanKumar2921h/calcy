@@ -8,6 +8,8 @@ body{
     align-items: center;
   background:linear-gradient(45deg,#0a0a0a,#3a4452);
     justify-content: center;
+    padding: 20vh;
+    
 }
 .calculator{
     border: 2px solid #717377;
@@ -15,14 +17,17 @@ body{
     border-radius: 20px;
     background: transparent;
     box-shadow: 0 0 15px white;
+
 }
 input{
     width: 320px;
+    height : 30px;
     padding:24px ;
     margin: 10px;
+    color: white ;
 border: none;
 background:transparent;
-font-size: 40px;
+font-size: 60px;
 text-align: right;
 }
 button{
